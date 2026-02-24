@@ -1,0 +1,8 @@
+---- Macro Pass-2 Output ----
+START 200
+ADD a1,a2
+L a1
+ST a2
+FIND a4
+N a4
+END

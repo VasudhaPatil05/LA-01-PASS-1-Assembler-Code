@@ -1,0 +1,18 @@
+LC initialized to: 200
+MOVER AREG, ='5'          -> LC=200
+MOVEM AREG, A             -> LC=201
+MOVER AREG, B             -> LC=202
+MOVER AREG, NEXT          -> LC=203
+MOVER CREG, LAST          -> LC=204
+ADD CREG, ='1'            -> LC=205
+BC   LT, BACK             -> LC=206
+A    DC 5                 -> LC=207
+B    DC 1                 -> LC=208
+MULT CREG, ='1'           -> LC=209
+COMP AREG, BACK           -> LC=210
+STOP                      -> LC=211
+ORIGIN NEXT+2             -> LC=212
+SUB CREG, NEXT            -> LC=2
+ORIGIN LAST+1             -> LC=3
+BACK DS 1                 -> LC=1
+LAST DS 1                 -> LC=2

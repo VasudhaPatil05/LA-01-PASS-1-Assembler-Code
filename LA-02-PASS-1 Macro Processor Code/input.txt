@@ -1,0 +1,14 @@
+introduction
+oops concept
+data abstraction and polymorphism
+solid principals
+composition 
+static methods 
+experience of java and python
+python gil
+python memory management works
+how to optiminze python application
+array and list difference 
+diff stack and queue
+complete code of binary search code
+reverse of string using stack 
